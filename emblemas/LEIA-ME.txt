@@ -1,0 +1,2 @@
+Coloque aqui as imagens dos emblemas: serie-nivel.png (ex.: feedback-1.png ... feedback-5.png), 40x40, fundo transparente.
+Veja a lista de séries no README.md.
